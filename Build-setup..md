@@ -15,3 +15,9 @@ You can visit [WampServer](https://wampserver.aviatechno.net/) to download lates
     - spring.datasource.url = jdbc:mysql://localhost:3306/ (name of your databse) ?serverTimezone=UTC
     - spring.datasource.username = (your user database)
     - spring.datasource.password = (Your password database)
+
+-Go to src/main/resources and create a file called email.properties. You should configure it with two properties:
+    
+    - email.username= (Here you should write your email).
+    - email.password= (Here you should generate a password for applications. Using gmail, you should go to [My account](https://myaccount.google.com/),
+and activate 2 steps autenticate and configure a new app paswords.
