@@ -4,4 +4,4 @@ This wiki is intended to help Developers and Reviewers to know what tools and ru
 
 # First time here?
 
-If this is your first time in here you'll probably need some help setting up the project. If that is your case check build setup.
+If this is your first time in here you'll probably need some help setting up the project. If that is your case check [Build setup](https://github.com/SebastianFurnier/Proyecto-omega/wiki/Build-setup.)
