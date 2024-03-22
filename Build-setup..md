@@ -11,6 +11,7 @@ You can visit [WampServer](https://wampserver.aviatechno.net/) to download lates
 - Create an empty database.
 - Clone this project.
 - Go to src/main/resources/application.properties and configure:
+
     - spring.datasource.url = jdbc:mysql://localhost:3306/ (name of your databse) ?serverTimezone=UTC
     - spring.datasource.username = (your user database)
     - spring.datasource.password = (Your password database)
