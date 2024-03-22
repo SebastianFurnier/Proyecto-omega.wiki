@@ -20,4 +20,6 @@ You can visit [WampServer](https://wampserver.aviatechno.net/) to download lates
     
     - email.username= (Here you should write your email).
     - email.password= (Here you should generate a password for applications)
-Using gmail, you should go to [My account](https://myaccount.google.com/) and activate 2 steps autenticate and configure a new app paswords
+Using gmail, you should go to [My account](https://myaccount.google.com/) and activate 2 steps autenticate and configure a new app passwords.
+
+Now you should be able to run the project.
