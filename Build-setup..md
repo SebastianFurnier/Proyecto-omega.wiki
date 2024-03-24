@@ -35,4 +35,12 @@ To push the main branch to DockerHub with every commit, use the main.yml file lo
 - EMAIL_PASSWORD
 - JWT_KEY
 
+## Make test.
+
+When the app is running locally, you should test it using Postman with the collection located in the root folder, named "Back postman-collection".
+
+In this collection, you should set up two environment variables: {{server}} and {{token}}. 
+- The {{server}} variable is configured with the URL of the backend server. You must change it to "localhost" for local testing.
+- Configure the {{token}} variable with the response from the admin login.
+
 Now you should be able to run the project.
