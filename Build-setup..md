@@ -24,4 +24,7 @@ You can visit [WampServer](https://wampserver.aviatechno.net/) to download the l
 
 If Using gmail, you should go to [My account](https://myaccount.google.com/) and enable 2-step authentication and configure a new app password.
 
+This file should be for local use only, it should not be pushed to your repository.
+In this repository, we use GitHub Secrets to save this data, and using GitHub Actions, we create the credentials.txt file and copy it to Docker Container before pushing it to DockerHub.
+
 Now you should be able to run the project.
