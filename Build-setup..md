@@ -3,6 +3,7 @@ This is a guide for building this project in your local enviromment.
 ## Requirements
 - Java 17 or higher.
 - MySql.
+- Maven.
 
 # Set up dev environment
 (We recommend using Wamp Server to manage the database.
@@ -26,5 +27,13 @@ If Using gmail, you should go to [My account](https://myaccount.google.com/) and
 
 This file should be for local use only, it should not be pushed to your repository.
 In this repository, we use GitHub Secrets to save this data, and using GitHub Actions, we create the credentials.txt file and copy it to Docker Container before pushing it to DockerHub.
+
+Using the file called main.yml in Proyecto-omega/.github/workflows, we push main branch to DockerHub in every commit. If you want to do this, you must configure these Secrets:
+
+- DOCKERHUB_USERNAME
+- DOCKERHUB_TOKEN
+- EMAIL
+- EMAIL_PASSWORD
+- JWT_KEY
 
 Now you should be able to run the project.
