@@ -13,13 +13,15 @@ You can visit [WampServer](https://wampserver.aviatechno.net/) to download the l
 - Navigate to src/main/resources/application.properties and configure:
 
     - spring.datasource.url = jdbc:mysql://localhost:3306/ (your database's name) ?serverTimezone=UTC
-    - spring.datasource.username = (your user database)
-    - spring.datasource.password = (Your database password)
+    - spring.datasource.username = (your user)
+    - spring.datasource.password = (Your password)
 
--Go to src/main/resources and create a file called "email.properties". Configure it with two properties:
+-Go to the main folder of your project and create a file called "credentials.txt". Configure it with these properties:
     
-    - email.username= (Your email adress).
-    - email.password= (Generate an app password here)
-If Using gmail, you should go to [My account](https://myaccount.google.com/) and eable 2-step authentication and configure a new app password.
+    -key="your key"
+    -email="your mail"
+    -email_password="your password for apps"
+
+If Using gmail, you should go to [My account](https://myaccount.google.com/) and enable 2-step authentication and configure a new app password.
 
 Now you should be able to run the project.
