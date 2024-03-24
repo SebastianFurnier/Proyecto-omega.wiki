@@ -25,10 +25,9 @@ You can visit [WampServer](https://wampserver.aviatechno.net/) to download the l
 
 If Using gmail, you should go to [My account](https://myaccount.google.com/) and enable 2-step authentication and configure a new app password.
 
-This file should be for local use only, it should not be pushed to your repository.
-In this repository, we use GitHub Secrets to save this data, and using GitHub Actions, we create the credentials.txt file and copy it to Docker Container before pushing it to DockerHub.
+This file is intended for local use only and should not be pushed to your repository. In this repository, we utilize GitHub Secrets to store this data. By using GitHub Actions, we generate the credentials.txt file and copy it to the Docker Container before pushing it to DockerHub.
 
-Using the file called main.yml in Proyecto-omega/.github/workflows, we push main branch to DockerHub in every commit. If you want to do this, you must configure these Secrets:
+To push the main branch to DockerHub with every commit, use the main.yml file located in Proyecto-omega/.github/workflows. To do this, you must configure these Secrets:
 
 - DOCKERHUB_USERNAME
 - DOCKERHUB_TOKEN
