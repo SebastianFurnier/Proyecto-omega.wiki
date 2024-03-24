@@ -25,6 +25,7 @@ Go to the main folder of your project and create a file called "credentials.txt"
 
 The key in this file is used to generate JWT tokens and can be any string you want.
 If Using gmail, you should go to [My account](https://myaccount.google.com/) and enable 2-step authentication and configure a new app password.
+
 This file is intended for local use only and should not be pushed to your repository. In this repository, we utilize GitHub Secrets to store this data. By using GitHub Actions, we generate the credentials.txt file and copy it to the Docker Container before pushing it to DockerHub.
 
 ## Configure database
